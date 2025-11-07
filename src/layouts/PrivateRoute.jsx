@@ -11,7 +11,7 @@ const PrivateRoute = ({ children, allowedRoles }) => {
 
   if (!isAuthenticated) return <Navigate to={routes.login} />;
 
-  if (allowedRoles && !roles.some((r) => allowedRoles.includes(r))) {
+  if (allowedRoles && !roles.some((r) => allowedRoles.includes(r.name))) {
     return <Navigate to={routes.unauthorized} />;
   }
 

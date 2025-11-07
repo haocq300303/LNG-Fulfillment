@@ -1,0 +1,12 @@
+{
+  "title": "Orders",
+  "filter": "Filter",
+  "clear": "Clear",
+  "col_item": "Item",
+  "col_order_id": "Order ID",
+  "col_customer": "Customer",
+  "col_date": "Date",
+  "col_shipping": "Shipping",
+  "col_tracking": "Tracking",
+  "col_actions": "Actions"
+}

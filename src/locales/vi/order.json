@@ -1,0 +1,12 @@
+{
+  "title": "Đơn hàng",
+  "filter": "Lọc",
+  "clear": "Xóa bộ lọc",
+  "col_item": "Sản phẩm",
+  "col_order_id": "Mã đơn hàng",
+  "col_customer": "Khách hàng",
+  "col_date": "Ngày tạo",
+  "col_shipping": "Vận chuyển",
+  "col_tracking": "Mã vận đơn",
+  "col_actions": "Hành động"
+}

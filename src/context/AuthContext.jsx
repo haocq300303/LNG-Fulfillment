@@ -11,11 +11,11 @@ export const AuthProvider = ({ children }) => {
 
   const loginUser = (authData) => {
     setUser(authData.user);
-    setAccessToken(authData.accessToken);
+    setAccessToken(authData.access_token);
     const roleUser = [authData.user.role];
     setRoles(roleUser || []);
     localStorage.setItem('auth', JSON.stringify(authData));
-    localStorage.setItem('accessToken', authData.accessToken);
+    localStorage.setItem('accessToken', authData.access_token);
   };
 
   const logout = () => {
@@ -26,13 +26,12 @@ export const AuthProvider = ({ children }) => {
     localStorage.removeItem('accessToken');
   };
 
-  // Load từ localStorage nếu đã đăng nhập trước đó
   useEffect(() => {
     const stored = localStorage.getItem('auth');
     if (stored) {
       const parsed = JSON.parse(stored);
       setUser(parsed.user);
-      setAccessToken(parsed.accessToken);
+      setAccessToken(parsed.access_token);
       const roleUser = [parsed.user?.role];
       setRoles(roleUser || []);
     }
